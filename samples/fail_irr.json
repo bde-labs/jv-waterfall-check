@@ -1,0 +1,7 @@
+{"terms": {"structure": "european", "tiers": [{"type": "irr_split", "rate": "0.08", "lp_pct": "0.9"}, {"type": "irr_split", "rate": "0.12", "lp_pct": "0.72"}, {"type": "split", "lp_pct": "0.54"}]},
+ "deals": [
+  {"id": "D-2", "contributions": [{"date": "2026-01-01", "lp": "900000.00", "gp": "100000.00"}], "distributions": [{"date": "2027-01-01", "amount": "100000.00"}, {"date": "2029-01-01", "amount": "1700000.00"}]}
+ ],
+ "stated": [
+  {"deal": "fund", "date": "2029-01-01", "tiers": [{"lp": "1028981.74", "gp": "114331.30"}, {"lp": "120000.00", "gp": "50715.36"}, {"lp": "208424.66", "gp": "177546.94"}]}
+ ]}
