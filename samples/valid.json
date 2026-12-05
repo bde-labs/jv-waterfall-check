@@ -1,0 +1,7 @@
+{"terms": {"structure": "european", "tiers": [{"type": "pref", "rate": "0.08", "accrual": "compound_anniversary", "day_count": "act365"}, {"type": "catch_up", "gp_share": "1.0", "carry": "0.2"}, {"type": "split", "lp_pct": "0.8"}]},
+ "deals": [
+  {"id": "D-1", "contributions": [{"date": "2026-01-01", "lp": "1000000.00", "gp": "0.00"}], "distributions": [{"date": "2029-01-01", "amount": "1500000.00"}]}
+ ],
+ "stated": [
+  {"deal": "fund", "date": "2029-01-01", "tiers": [{"lp": "1259712.00", "gp": "0.00"}, {"lp": "0.00", "gp": "64928.00"}, {"lp": "140288.00", "gp": "35072.00"}]}
+ ]}
