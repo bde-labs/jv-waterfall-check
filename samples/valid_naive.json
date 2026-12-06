@@ -1,0 +1,9 @@
+{"terms": {"structure": "american_naive", "tiers": [{"type": "pref", "rate": "0.08", "accrual": "compound_anniversary", "day_count": "act365"}, {"type": "catch_up", "gp_share": "1.0", "carry": "0.2"}, {"type": "split", "lp_pct": "0.8"}]},
+ "deals": [
+  {"id": "N-1", "contributions": [{"date": "2026-01-01", "lp": "500000.00", "gp": "0.00"}], "distributions": [{"date": "2028-01-01", "amount": "900000.00"}]},
+  {"id": "N-2", "contributions": [{"date": "2026-01-01", "lp": "500000.00", "gp": "0.00"}], "distributions": [{"date": "2028-01-01", "amount": "300000.00"}]}
+ ],
+ "stated": [
+  {"deal": "N-1", "date": "2028-01-01", "tiers": [{"lp": "583200.00", "gp": "0.00"}, {"lp": "0.00", "gp": "20800.00"}, {"lp": "236800.00", "gp": "59200.00"}]},
+  {"deal": "N-2", "date": "2028-01-01", "tiers": [{"lp": "300000.00", "gp": "0.00"}, {"lp": "0.00", "gp": "0.00"}, {"lp": "0.00", "gp": "0.00"}]}
+ ]}
